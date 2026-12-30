@@ -1,8 +1,8 @@
 from html import escape
-B="https://ontoterrorist.github.io/"
-P=[("ontoterrorist","ontoterrorist","Filosofía de la mente, lógica y juegos para pensar con las manos."),
-("onto","onto","La bandada de ontoterrorist, en su versión inquietante."),
-("ontoterrorista","ontoterrorista","Un tren, una pantalla que se quiebra y una breve biografía filosófica."),
+B="https://onto-studio.github.io/"
+P=[("onto-studio","onto-studio","Filosofía de la mente, lógica y juegos para pensar con las manos."),
+("onto","onto","La bandada de onto-studio, en su versión inquietante."),
+("onto-studio","onto-studio","Un tren, una pantalla que se quiebra y una breve biografía filosófica."),
 ("logica-advance","Lógica Advance","Lógica formal con deducción natural al estilo Fitch."),
 ("logic-advance","Logic Advance","Formal logic with Fitch-style natural deduction, in English."),
 ("logica","Lógica por Árboles","Lógica formal con árboles semánticos."),
@@ -16,7 +16,7 @@ P=[("ontoterrorist","ontoterrorist","Filosofía de la mente, lógica y juegos pa
 ("ruso","Aprende ruso","Diálogos por niveles, gramática y repetición espaciada."),
 ("aprendiendo-ajedrez","Aprendiendo Ajedrez","Ajedrez para niños y niñas."),
 ("entrenador-pgn","Entrenador PGN","Entrena partidas de ajedrez con repetición espaciada."),
-("Math-Slop-finanza","Todo lo que necesitas para entender los mercados","Introducción a los mercados financieros.")]
+("math-finanza","Todo lo que necesitas para entender los mercados","Introducción a los mercados financieros.")]
 li="\n".join(f'<li><a href="/{s}/"{" lang=en" if s in("logic-advance","logic-tableaux") else ""}>{escape(t)}</a><p>{escape(d)}</p></li>' for s,t,d in P)
 open("index.html","w",encoding="utf-8",newline="\n").write(f'''<!DOCTYPE html>
 <html lang="es">
@@ -24,8 +24,8 @@ open("index.html","w",encoding="utf-8",newline="\n").write(f'''<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="google-site-verification" content="iINACpux6LsYcdETPFmOhOFy8FFhmSolV8O5rto0yFM">
-<title>ontoterrorist: juegos y aplicaciones de lógica, filosofía e idiomas</title>
-<meta name="description" content="Todos los proyectos de ontoterrorist: juegos de lógica, metafísica y falacias, un atlas de neuroanatomía, latín, ruso, álgebra y ajedrez.">
+<title>onto-studio: juegos y aplicaciones de lógica, filosofía e idiomas</title>
+<meta name="description" content="Todos los proyectos de onto-studio: juegos de lógica, metafísica y falacias, un atlas de neuroanatomía, latín, ruso, álgebra y ajedrez.">
 <link rel="canonical" href="{B}">
 <style>
 body{{margin:0;background:#0b0b0b;color:#e8e6e1;font:18px/1.5 Georgia,serif}}
@@ -37,7 +37,7 @@ a{{color:inherit;font-size:1.25rem;text-underline-offset:.2em}}
 p{{margin:.25rem 0 0;color:#aaa}}
 </style>
 </head>
-<body><main><h1>ontoterrorist</h1><ul>
+<body><main><h1>onto-studio</h1><ul>
 {li}
 </ul></main></body>
 </html>
