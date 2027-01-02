@@ -2,7 +2,7 @@ from html import escape
 B="https://onto-studio.github.io/"
 P=[("onto-studio","onto-studio","Filosofía de la mente, lógica y juegos para pensar con las manos."),
 ("onto","onto","La bandada de onto-studio, en su versión inquietante."),
-("onto-studio","onto-studio","Un tren, una pantalla que se quiebra y una breve biografía filosófica."),
+("ontoterrorista","onto-studio","Un tren, una pantalla que se quiebra y una breve biografía filosófica."),
 ("logica-advance","Lógica Advance","Lógica formal con deducción natural al estilo Fitch."),
 ("logic-advance","Logic Advance","Formal logic with Fitch-style natural deduction, in English."),
 ("logica","Lógica por Árboles","Lógica formal con árboles semánticos."),
@@ -11,6 +11,7 @@ P=[("onto-studio","onto-studio","Filosofía de la mente, lógica y juegos para p
 ("falacia-advance","Falacia Advance","Aprende a detectar falacias formales e informales."),
 ("metafisica-advance","Metafísica Advance","Juego de rol para aprender metafísica."),
 ("algebra-codice","El Códice de Álgebra","Álgebra universitaria con problemas y demostraciones."),
+("epistemia","Epistemia","Juego 3D de bloques para aprender epistemología y filosofía de la ciencia."),
 ("neuroanatomia","Neuroatlas","Atlas interactivo de neuroanatomía funcional en 3D."),
 ("lingua-latina","Lingua Latina","Aprende latín capítulo a capítulo."),
 ("ruso","Aprende ruso","Diálogos por niveles, gramática y repetición espaciada."),
